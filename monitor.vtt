@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+[Green LED, normal status]
+
+00:00:17.000 --> 00:00:31.000
+[Alarm buzzer sounds and the red LED lights up]
+
+00:00:37.000 --> 00:00:43.000
+[Green LED, normal status returns]
